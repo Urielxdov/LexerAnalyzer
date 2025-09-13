@@ -1,4 +1,4 @@
-package lexer.lexical_analizer;
+package data_structures.lexer;
 
 public class LexicalAnalizer {
 }
